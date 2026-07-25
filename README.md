@@ -11,14 +11,8 @@ Data Preprocessing:
     Standardized numerical values using StandardScaler.
 
 EDA:
-    give better understanding.
-    Relationship between input and output.
-
-Feature Engineering:
-    Create a  important new feature.
-    Remove Unnecessary feature.
-    Select Relevant feature for output.
-    
+    Give better understanding.
+    Relationship between Features.
 
 K-Means Clustering:
     Similar mobiles belong to the same cluster.
